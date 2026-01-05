@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Junior Developer | Portfolio</title>  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Inter, Arial, sans-serif;
+      background: #0b1220;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    h1 { font-size: 42px; margin-bottom: 16px; }
+    h2 { font-size: 28px; margin-bottom: 30px; }
+    h3 { margin-bottom: 10px; }
+
+    p { color: #cbd5f5; }
+
+    section { margin-bottom: 100px; }
+    
+    .tags { margin-top: 20px; }
+
+    .tag {
+      display: inline-block;
+      background: #1e293b;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin: 0 8px 8px 0;
+      font-size: 14px;
+    }
+
+
+    .hero-project {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 28px;
+      overflow: hidden;
+      margin-bottom: 100px;
+    }
+
+    .hero-image {
+      width: 80%;
+      height: 380px;
+      background: #111827;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 18px;
+      border-radius: 35px;
+    }
+
+    .hero-content {
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .centered{
+      text-align: center;
+    }
+
+    .hero-link {
+      color: #89a2f5;
+      text-decoration: none;
+    }
+
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+    }
+
+    .project {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .stack {
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: #64748b;
+      padding: 40px 0;
+      border-top: 1px solid #1e293b;
+    }
+
+    @media (max-width: 900px) {
+      .projects { grid-template-columns: 1fr; }
+      h1 { font-size: 34px; }
+      .hero-image { height: 260px; }
+    }
+  </style></head>
+<body>
+  <div class="container">  
+  <h1>Junior Web / Unity Developer</h1>
+  <p>
+    Начинающий разработчик, ориентированный на практику и реальные проекты.
+    Создаю веб-приложения и игровые прототипы.
+    Ищу удалённую работу.
+  </p>
+
+  <div class="tags">
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">React</span>
+    <span class="tag">C#</span>
+    <span class="tag">Unity</span>
+  </div>
+</div>
+<div class="container">  
+  <div class="hero-project">
+    <div class="hero-content">
+  <h1>Сайт для фотостудии</h1>
+  <p class="centered">
+    Сайт для фотостудии с акцентом на визуальную подачу, галерею работ
+    и удобную навигацию для клиентов. 
+    Состоит из нескольких страниц, связанных между собой
+  </p>
+  <a href="https://yooproduction.ru" class="hero-link">(сайт студии)</a>
+  <div class="stack">HTML, CSS, JavaScript</div>
+</div>
+
+  </div> <section>
+    <h2>Другие проекты</h2><div class="projects">
+
+  <div class="project">
+    <h3>Онлайн магазин (React)</h3>
+    <p>
+      Веб-приложение интернет-магазина с каталогом товаров, которые подгружаются с сервера и корзиной.
+    </p>
+    <div class="stack">React, JavaScript</div>
+  </div>
+
+  <div class="project">
+    <h3>Калькулятор калорий</h3>
+    <p>
+      Сервис для расчёта суточной нормы калорий, а также подсчета калорий и БЖУ в различных продуктах с простым интерфейсом.
+    </p>
+    <div class="stack">HTML, CSS, JavaScript</div>
+  </div>
+
+  <div class="project">
+    <h3>Словарь с практикой</h3>
+    <p>
+      Онлайн-словарь с отдельной страницей тестирования знаний слов.
+    </p>
+    <div class="stack">HTML, CSS, JavaScript</div>
+  </div>
+
+  <div class="project">
+    <h3>Игра на Unity</h3>
+    <p>
+      Игровой прототип с управлением персонажем, UI, базовой логикой и встроенным искуственным интеллектом.
+    </p>
+    <div class="stack">Unity, C#</div>
+  </div>
+
+</div>
+
+  </section>   <section>
+    <h2>Контакты</h2>
+    <p>Email: mihailwebdeveloper1554@gmail.com</p>
+    <p>Telegram: @kl0ynAda</p>
+    <p>GitHub: github.com/zxc-mihail</p>
+  </section>  <footer>
+    © 2026 · Junior Developer Portfolio
+  </footer></div></body>
+</html>
